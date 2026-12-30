@@ -1,0 +1,13 @@
+/* =================================
+   FOOTER
+================================= */
+
+.site-footer {
+  padding: 30px 6%;
+  text-align: center;
+  background-color: var(--bg-dark);
+}
+.site-footer > img {
+  width: 30px;
+  height: 30px;
+}

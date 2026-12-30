@@ -1,0 +1,29 @@
+/* =================================
+   HEADER
+================================= */
+
+.header-palm-dread-flexbox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 6%;
+  background-color: var(--bg-black);
+  color: var(--text-white);
+}
+
+.header-palm-dread-flexbox-1 {
+  color: var(--text-white);
+}
+
+.header-palm-dread-flexbox-2 {
+  display: flex;
+  gap: 24px;
+}
+.header-palm-dread-flexbox-2 a {
+  color: white;
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}

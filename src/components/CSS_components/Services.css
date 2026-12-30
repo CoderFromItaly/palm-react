@@ -1,0 +1,52 @@
+/* =================================
+   SERVIZI
+================================= */
+
+.dread-images {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 50px;
+}
+.dread-images article {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.nostri-servizi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+article > * {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+p {
+  text-align: center;
+}
+.button-services {
+  padding: 14px 24px;
+  border: none;
+  background-color: var(--accent-brown);
+  color: white;
+  cursor: pointer;
+  border-radius: 999px;
+  font-weight: bold;
+  width: 150px;
+}
+
+.button-services:hover {
+  background-color: white;
+  color: var(--accent-brown);
+  cursor: pointer;
+}

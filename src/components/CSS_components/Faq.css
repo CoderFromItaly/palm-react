@@ -1,0 +1,27 @@
+/* =================================
+   FAQ
+================================= */
+
+.faq-flexbox-parent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+button {
+  width: 100%;
+  padding: 20px;
+  background: none;
+  border: 1px solid var(--border);
+  color: white;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-flexbox-parent > img {
+  width: 42%;
+  max-width: 750px;
+  height: 600px;
+  padding: 0;
+  object-fit: cover;
+  flex-shrink: 0;
+}

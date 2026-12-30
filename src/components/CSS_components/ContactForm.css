@@ -1,0 +1,34 @@
+/* =================================
+   FORM CONTATTI/CONTACT FORMS
+================================= */
+.contact-form-flex-padre {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 160px;
+  padding: 20px;
+}
+.contact-form-flex-padre > section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  max-width: 200px;
+}
+.contact-form-flex-padre > form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+}
+.contact-form-flex-padre > form > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+textarea {
+  width: 190px;
+  max-width: 300px;
+}
